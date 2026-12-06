@@ -18,6 +18,10 @@ uv sync
 uv run pytest
 ```
 
+CI also runs `uv run ruff check .` and `uv run pyright`. Every function is
+annotated (never with `Any`), messages go through `logging` rather than
+`print`, and neither tool's suppression comments are used.
+
 AOC compiles its generated kernels when you first build them, so you need a
 C compiler (`gcc` or `clang`).
 
